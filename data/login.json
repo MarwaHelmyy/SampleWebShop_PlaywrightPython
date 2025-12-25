@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "userEmail": "MariaTest100@gmail.com",
+      "userPassword": "123456",
+      "topMenucategory": "ElECTRONICS",
+      "item": "Cell phones",
+      "productname": "Phone Cover",
+      "countryname": "Egypt",
+      "city": "Cairo",
+      "address": "NewCairo",
+      "zipcode": "1234",
+      "phone": "123456",
+      "enquiry": "Please contact me!"
+    },
+    {
+      "userEmail": "MariaTest3@gmail.com",
+      "userPassword": "123456",
+      "topMenucategory": "APPAREL & SHOES",
+      "productname": "Blue and green Sneaker",
+      "emailfriend": "MadonaTest@gmail.com",
+      "topMenucategory_2": "DIGITAL DOWNLOADS",
+      "productname_2": "3rd Album"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "users": [
+    {
+      "userEmail": "MariaTest100@gmail.com",
+      "userPassword": "123456",
+      "topMenucategory": "ElECTRONICS",
+      "item": "Cell phones",
+      "productname": "Phone Cover",
+      "countryname": "Egypt",
+      "city": "Cairo",
+      "address": "NewCairo",
+      "zipcode": "1234",
+      "phone": "123456",
+      "enquiry": "Please contact me!"
+    },
+    {
+      "userEmail": "MariaTest3@gmail.com",
+      "userPassword": "123456",
+      "topMenucategory": "APPAREL & SHOES",
+      "productname": "Blue and green Sneaker",
+      "emailfriend": "MadonaTest@gmail.com",
+      "topMenucategory_2": "DIGITAL DOWNLOADS",
+      "productname_2": "3rd Album"
+    },
+    {
+      "userEmail": "MadonaTest@gmail.com",
+      "userPassword": "12345678*Ma",
+      "topMenucategory": "JEWELRY",
+      "productname": "Black & White Diamond Heart"
+    },
+    {
+      "userEmail": "MadonaTest@gmail.com",
+      "userPassword": "12345678*Ma",
+      "productname": "Gift",
+      "desiredproduct": "$25 Virtual Gift Card",
+      "recipientname": "Maria Test",
+      "recipientemail": "MariaTest100@gmail.com"
+    },
+    {
+      "userEmail": "MadonaTest51@gmail.com",
+      "userPassword": "123456",
+      "newpassword": "12345678"
+    },
+    {
+      "userEmail": "MadonaTest51@gmail.com",
+      "userPassword": "12345678",
+      "topMenucategory": "COMPUTERS",
+      "item": "Notebooks",
+      "productname": "14.1-inch Laptop",
+      "countryname": "Egypt",
+      "city": "Cairo",
+      "address": "NewCairo",
+      "zipcode": "1234",
+      "phone": "123456"
+    }
+  ]
+}
